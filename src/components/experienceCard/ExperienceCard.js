@@ -85,13 +85,13 @@ class ExperienceCard extends Component {
                   <div className="experience-card-heading-right">
                     <p
                       className="experience-card-duration"
-                      style={{ color: theme.secondaryText }}
+                      style={{ color: theme.text }}
                     >
                       {experience["duration"]}
                     </p>
                     <p
                       className="experience-card-location"
-                      style={{ color: theme.secondaryText }}
+                      style={{ color: theme.text }}
                     >
                       {experience["location"]}
                     </p>
@@ -106,7 +106,9 @@ class ExperienceCard extends Component {
                 }}
               >
                 <div className="repo-description" />
-                {experience["description"]}
+                <p style={{ color: theme.text, lineHeight: 1.6 }}>
+                  {experience["description"]}
+                </p>
               </div>
             </div>
           </div>

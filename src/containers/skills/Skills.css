@@ -3,6 +3,16 @@
   overflow: hidden;
 }
 
+.skills-row {
+  display: flex;
+  gap: 30px;
+}
+
+.skills-row > .skills-main-div {
+  flex: 1;
+  min-width: 0;
+}
+
 .skills-header {
   font-size: 60px;
   line-height: normal;

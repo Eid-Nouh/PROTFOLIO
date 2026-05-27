@@ -7,36 +7,31 @@
 
 .card-title {
   font-family: "Google Sans Medium";
-  font-size: 23px;
-  /* color: #000000; */
+  font-size: 22px;
+  margin: 0;
 }
 
 .card-subtitle {
   font-family: "Google Sans Medium";
-  font-size: 18px;
-  /* color: #000000; */
-  margin-top: 7px;
-  margin-bottom: 5px;
+  font-size: 17px;
+  margin-top: 6px;
+  margin-bottom: 0;
+  opacity: 0.8;
 }
 
 .card-img {
-  width: 200px;
+  width: 180px;
   height: auto;
-  border-radius: 50%;
-  padding: 10px;
-  border: 1px solid #d9dbdf;
-  /* background-color: #6c63ff; */
-  /* background: transparent; */
-  box-shadow: 5px 5px 5px #d9dbdf;
+  border-radius: 16px;
+  padding: 8px;
+  border: 1px solid rgba(0, 212, 170, 0.12);
 }
 
 .body-header {
   max-width: inherit;
   display: flex;
-  /* width: 100%; */
-  /* background-color:#6c63ff99; */
-  border-radius: 7px 7px 0px 0px;
-  padding: 10px;
+  border-radius: 12px 12px 0px 0px;
+  padding: 16px 20px;
 }
 
 .body-header-title {
@@ -47,102 +42,95 @@
 .body-header-duration {
   width: 20%;
 }
+
 .duration {
   font-family: "Google Sans Regular";
-  font-size: 16px;
-  /* color: #212121; */
+  font-size: 15px;
   padding-right: 10px;
   float: right;
+  opacity: 0.8;
 }
 
 .body-content {
   max-width: inherit;
-  /* width: 100%; */
-  border-radius: 0px 0px 7px 7px;
-  padding: 10px;
+  border-radius: 0px 0px 12px 12px;
+  padding: 8px 20px 16px;
   justify-content: center;
   align-items: center;
-  /* box-shadow: 5px 5px 5px #d3d3d3; */
 }
 
 .content-list {
   padding-left: 10px;
   padding-right: 10px;
   font-family: "Google Sans Regular";
+  font-size: 15px;
+  line-height: 1.6;
+  opacity: 0.85;
 }
 
 .card-body {
-  /* background-color: #00FF00; */
-  border-bottom: 1px solid #d9dbdf;
-  border-left: 1px solid #d9dbdf;
-  border-right: 1px solid #d9dbdf;
-  border-radius: 7px;
+  border: 1px solid rgba(0, 212, 170, 0.1);
+  border-radius: 12px;
   margin: 10px;
-  box-shadow: 5px 5px 5px #d9dbdf;
+  transition: all 0.3s ease;
+}
+
+.card-body:hover {
+  border-color: rgba(0, 212, 170, 0.25);
 }
 
 .visit-btn {
-  /* background-color: #6c63ff99; */
   display: inline-block;
-  margin: 0px 10px 10px 0px;
-  padding: 10px;
-  border-radius: 7px;
-  border: 0px;
+  margin: 8px 10px 10px 0px;
+  padding: 10px 18px;
+  border-radius: 10px;
+  border: none;
   float: right;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
 }
 
 .visit-btn:hover {
-  /* background-color:#6c63ffcc; */
+  opacity: 0.8;
 }
 
 .btn {
   margin: 0px;
   padding: 0px;
   font-family: "Google Sans Regular";
-  /* color: #000000; */
-}
-
-@media (max-width: 1380px) {
+  font-size: 14px;
 }
 
 @media (max-width: 768px) {
   .degree-card {
     flex-direction: column;
   }
-
   .body-header {
     flex-direction: column;
   }
-
   .body-header-title {
     width: 100%;
   }
-
   .body-header-duration {
     padding: 0;
     margin: 0;
     width: 100%;
   }
-
   .duration {
     padding: 0px;
     margin: 0px;
     float: left;
   }
-
   .card-img {
-    width: 200px;
+    width: 160px;
   }
-
   .card-body {
     width: 100% !important;
   }
-
   .card-title {
-    font-size: 20px;
+    font-size: 18px;
   }
-
   .card-subtitle {
-    font-size: 16px;
+    font-size: 15px;
   }
 }

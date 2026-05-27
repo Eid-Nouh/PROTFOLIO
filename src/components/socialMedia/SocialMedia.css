@@ -1,19 +1,23 @@
 .social-media-div {
   font-size: 2em;
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
 }
 
 .icon-button i {
   color: white;
 }
+
 .icon-button {
   margin-bottom: 10px;
 }
 
 .icon-button i {
-  border-radius: 2.6rem;
+  border-radius: 50%;
   cursor: pointer;
   display: inline-block;
-  font-size: 1.3rem;
+  font-size: 1.2rem;
   height: 2.6rem;
   line-height: 2.6rem;
   margin: 0 5px;
@@ -25,46 +29,17 @@
   user-select: none;
   width: 2.6rem;
   margin-bottom: 10px;
+  transition: all 0.3s ease;
 }
 
-/* .facebook i {
-  background-color: #3b5998;
+.icon-button i:hover {
+  transform: translateY(-3px);
+  filter: brightness(1.2);
 }
 
-.linkedin i {
-  background-color: #0e76a8;
-}
-
-.github i {
-  background-color: #333;
-}
-
-.gitlab i {
-  background-color: #fca326;
-}
-
-.google i {
-  background-color: #ea4335;
-}
-
-.twitter i {
-  background-color: #1da1f2;
-}
-
-.instagram i {
-  background-color: #E4405F;
-} */
-
-/*Hover Transition*/
-/* .twitter i:hover, .google i:hover, .gitlab i:hover,
-.github i:hover ,.linkedin i:hover ,.facebook i:hover, .instagram i:hover{
-  background-color: black;
-  transition: 0.3s ease-in;
-} */
-
-/* Media Query */
 @media (max-width: 768px) {
   .social-media-div {
     text-align: center;
+    justify-content: center;
   }
 }

@@ -6,7 +6,7 @@ import ExperienceAccordion from "../../containers/experienceAccordion/Experience
 import "./Experience.css";
 import { experience } from "../../portfolio.js";
 import { Fade } from "react-reveal";
-import ExperienceImg from "./ExperienceImg";
+import ProjectsImg from "../projects/ProjectsImg";
 
 // const experience = {
 // 	title: "Experience",
@@ -158,7 +158,7 @@ class Experience extends Component {
 									src={require(`../../assets/images/${experience["header_image_path"]}`)}
 									alt=""
 								/> */}
-                <ExperienceImg theme={theme} />
+                <ProjectsImg theme={theme} />
               </div>
               <div className="experience-heading-text-div">
                 <h1
@@ -175,7 +175,7 @@ class Experience extends Component {
                 </h3>
                 <p
                   className="experience-header-detail-text subTitle"
-                  style={{ color: theme.secondaryText }}
+                  style={{ color: "#ffffff" }}
                 >
                   {experience["description"]}
                 </p>

@@ -1,4 +1,138 @@
 .raw_logo {
-  height: 305;
-  width: 440;
+  height: 340px;
+  width: 340px;
+  filter: drop-shadow(0 0 20px rgba(0, 212, 170, 0.08));
+}
+
+/* Hexagon draw animation */
+.hex-outer {
+  stroke-dasharray: 800;
+  stroke-dashoffset: 800;
+  animation: draw-hex 2s ease forwards, glow-pulse 3s ease-in-out infinite 2s;
+}
+
+.hex-inner {
+  stroke-dasharray: 600;
+  stroke-dashoffset: 600;
+  animation: draw-hex 1.5s ease forwards 0.5s;
+}
+
+/* Circuit lines */
+.circuit-h {
+  stroke-dasharray: 200;
+  stroke-dashoffset: 200;
+  animation: draw-line 1s ease forwards 1.2s;
+}
+
+.circuit-v {
+  stroke-dasharray: 240;
+  stroke-dashoffset: 240;
+  animation: draw-line 1s ease forwards 1.2s;
+}
+
+/* Dots fade in */
+.dot {
+  opacity: 0;
+  animation: fade-dot 0.5s ease forwards;
+}
+
+.dot:nth-child(5) {
+  animation-delay: 1.6s;
+}
+.dot:nth-child(6) {
+  animation-delay: 1.7s;
+}
+.dot:nth-child(7) {
+  animation-delay: 1.8s;
+}
+.dot:nth-child(8) {
+  animation-delay: 1.9s;
+}
+.dot:nth-child(9) {
+  animation-delay: 2s;
+}
+.dot:nth-child(10) {
+  animation-delay: 2.1s;
+}
+.dot:nth-child(11) {
+  animation-delay: 2.2s;
+}
+.dot:nth-child(12) {
+  animation-delay: 2.3s;
+}
+.dot:nth-child(13) {
+  animation-delay: 2.4s;
+}
+.dot:nth-child(14) {
+  animation-delay: 2.5s;
+}
+
+/* Letters draw */
+.letter-e {
+  stroke-dasharray: 160;
+  stroke-dashoffset: 160;
+  animation: draw-letter 0.8s ease forwards 1.8s;
+}
+
+.letter-i {
+  stroke-dasharray: 80;
+  stroke-dashoffset: 80;
+  animation: draw-letter 0.6s ease forwards 2.2s;
+}
+
+.letter-d {
+  stroke-dasharray: 180;
+  stroke-dashoffset: 180;
+  animation: draw-letter 0.8s ease forwards 2.6s;
+}
+
+/* Tagline */
+.tagline {
+  opacity: 0;
+  animation: fade-up 0.6s ease forwards 3.2s;
+}
+
+@keyframes draw-hex {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes draw-line {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes draw-letter {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes fade-dot {
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes glow-pulse {
+  0%,
+  100% {
+    filter: drop-shadow(0 0 6px rgba(0, 212, 170, 0.3));
+  }
+  50% {
+    filter: drop-shadow(0 0 18px rgba(0, 212, 170, 0.6));
+  }
 }

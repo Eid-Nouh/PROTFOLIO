@@ -195,4 +195,18 @@ export const materialTealTheme = {
   splashBg: "#05505E",
 };
 
-export const chosenTheme = blueTheme;
+export const cyberTheme = {
+  body: "#0B1120",
+  text: "#E8EDF5",
+  expTxtColor: "#94A3B8",
+  highlight: "#00D4AA",
+  dark: "#060B15",
+  secondaryText: "#64748B",
+  imageHighlight: "#00D4AA",
+  compImgHighlight: "#0F1A2E",
+  jacketColor: "#0D1B2A",
+  headerColor: "#00D4AA18",
+  splashBg: "#0B1120",
+};
+
+export const chosenTheme = cyberTheme;

@@ -1,10 +1,13 @@
 .footer-text {
   text-align: center;
-  /* color: #868e96; */
-  font-weight: bold;
+  font-weight: 500;
   font-family: "Google Sans Regular";
+  font-size: 15px;
+  letter-spacing: 0.3px;
 }
 
 .footer-div {
-  margin-top: 2rem;
+  margin-top: 4rem;
+  padding: 2rem 0;
+  border-top: 1px solid rgba(0, 212, 170, 0.08);
 }
