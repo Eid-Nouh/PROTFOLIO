@@ -1,7 +1,7 @@
 import React from "react";
 import "./Contact.css";
 import SocialMedia from "../../components/socialMedia/SocialMedia";
-import { contactPageData } from "../../portfolio";
+import contactPageData from "../../contactData";
 
 export default function Contact() {
   return (
