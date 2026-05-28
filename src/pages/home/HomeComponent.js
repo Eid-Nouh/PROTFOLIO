@@ -15,6 +15,7 @@ import "./../../pages/projects/Projects.css";
 import "./../../containers/experienceAccordion/ExperienceAccordion.css";
 import "./../../containers/certifications/Certifications.css";
 import "./../../pages/contact/ContactComponent.css";
+
 import {
   greeting,
   projectsHeader,
@@ -100,7 +101,7 @@ class Home extends Component {
         </div>
         <div className="repo-cards-div-main">
           {ProjectsData.data.map((repo) => {
-            return <GithubRepoCard repo={repo} theme={theme} />;
+            return <GithubRepoCard key={repo.id} repo={repo} theme={theme} />;
           })}
         </div>
         <div style={{ marginBottom: "60px" }}>
